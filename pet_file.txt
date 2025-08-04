@@ -1,0 +1,6 @@
+Guts, 12, 35, dog
+Casca, 10, 60, dog
+Griffith, 1, 8, cat
+Void, 8, 12, cat
+Slan, 3, 23, dog
+Rictus, 5, 22, cat
