@@ -7,8 +7,7 @@ Date Created: February 26, 2024
 This file tracks the offered services
 """
 
-from pets import Pets
-from prices import Prices
+
 from datetime import datetime, timedelta
 
 
@@ -23,8 +22,6 @@ class Services(object):
         """
         self.service = service
         self.price_obj = price_obj.from_file()
-        # time_now = str(datetime.now())
-        # delta = str(timedelta(days=7))
         time_now = datetime.now()
         delta = timedelta(days=7)
         obj_appointment = time_now + delta
